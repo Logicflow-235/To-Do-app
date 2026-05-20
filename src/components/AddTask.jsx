@@ -9,8 +9,35 @@ function AddTask(){
     }
     return(
         <div>
-        <input onChange={userInput} value={taskText} type="text" placeholder="Add task"/>
-        <button onClick={()=>{dispatch(addTask(taskText)); setTaskText("");}}>ADD</button>
+            <h1 style={{ fontStyle:"italic",
+                fontSize:"2.9rem",
+                textAlign:"center",
+                fontFamily: "Georgia, Palatino Linotype, serif",
+            }}>Things To Do</h1>
+            <hr style={{marginBottom:"20px", 
+                width:"70vw"
+            }}/>
+            <div style={{
+                display:"flex",
+                alignContent:"center",
+                justifyContent:"center"
+            }}>
+                 <input style={{
+                    width:"40%",
+                    height:"35px",
+                    borderRadius:"10px",
+                    border:'2px solid #5C5346',
+                    backgroundColor:"#ffffff"
+                 }} onChange={userInput} value={taskText} type="text" placeholder="Add task"/>
+                 <button style={{
+                   backgroundColor:"#8B6F47" ,
+                   color:"whitesmoke",
+                   padding:"10px",
+                   marginLeft:"10px",
+                   borderRadius:'5px'
+                 }} onClick={()=>{dispatch(addTask(taskText)); setTaskText("");}}>ADD</button>
+            </div>
+       
         </div>
     );
 }

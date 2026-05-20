@@ -23,7 +23,13 @@ function App (){
    }
 }, [tasks]);
   return(
-    <div>
+    <div style={{display:"flex",
+      justifyContent:"center",
+      alignItems:"center",
+      flexDirection:"column",
+      height:"100vh",
+     
+    }}>
       <AddTask/>
       <AddList/>
     </div>
