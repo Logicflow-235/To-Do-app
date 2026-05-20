@@ -18,10 +18,13 @@ state.tasks.push(newTask);
       state.tasks = state.tasks.filter((task)=>task.id!==action.payload )
     
   },
+   setTasks: (state, action) => {
+      state.tasks = action.payload;
+   },
   toggleTask: (state, action)=>{
     state.tasks =state.tasks.map((task)=>task.id===action.payload ?{...task, completed:!task.completed}: task)
   }
 }
 });
 export default ToDoSlice.reducer;
-export const{addTask, deleteTask, toggleTask}= ToDoSlice.actions
+export const{addTask, setTasks, deleteTask, toggleTask}= ToDoSlice.actions

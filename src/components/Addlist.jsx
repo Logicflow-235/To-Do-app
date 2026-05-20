@@ -10,7 +10,7 @@ function AddList(){
             <ul>
                 {
                     tasks.filter((task)=>
-                        task.completed== false).map( (task)=>(
+                        task.completed=== false).map( (task)=>(
                            <li key={task.id}>
                                 <label><input type="checkbox" checked={task.completed} onChange={()=>{dispatch(toggleTask(task.id))}}/>{task.text}  </label>
                                <button type="button" onClick={()=>{dispatch(deleteTask(task.id))}}>X</button>
@@ -25,7 +25,7 @@ function AddList(){
              <ul>
                 {
                     tasks.filter((task)=>
-                        task.completed== true).map( (task)=>(
+                        task.completed=== true).map( (task)=>(
                            <li key={task.id}>
                                 <label><input type="checkbox" checked={task.completed} onChange={()=>{dispatch(toggleTask(task.id))}}/>{task.text}  </label>
                                <button type="button" onClick={()=>{dispatch(deleteTask(task.id))}}>X</button>
