@@ -61,6 +61,7 @@ function AddList(){
                                 verticalAlign:"middle",
                                 height: "13px",
                                 cursor: "pointer",
+                                accentColor:'#dd870f'
                                 }} 
                                 type="checkbox" checked={task.completed} onChange={()=>{dispatch(toggleTask(task.id))}}/>{task.text}  </label>
                                <button style={{ border:"none",
