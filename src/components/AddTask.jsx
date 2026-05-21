@@ -27,15 +27,21 @@ function AddTask(){
                     height:"35px",
                     borderRadius:"10px",
                     border:'2px solid #5C5346',
-                    backgroundColor:"#ffffff"
-                 }} onChange={userInput} value={taskText} type="text" placeholder="Add task"/>
+                    backgroundColor:"#ffffff",
+                    paddingLeft:"10px",
+                     fontSize:"1.1rem"
+                 }}
+                 onKeyDown={(e)=> e.key === "Enter"&& dispatch(addTask(taskText))}
+                 onChange={userInput} value={taskText} type="text" placeholder="Add task"/>
                  <button style={{
                    backgroundColor:"#8B6F47" ,
                    color:"whitesmoke",
                    padding:"10px",
                    marginLeft:"10px",
                    borderRadius:'5px'
-                 }} onClick={()=>{dispatch(addTask(taskText)); setTaskText("");}}>ADD</button>
+                 }} onClick={()=>{if (!taskText.trim()) return;
+                  dispatch(addTask(taskText.trim()));
+                   setTaskText("");}}>ADD</button>
             </div>
        
         </div>
