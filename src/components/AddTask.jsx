@@ -30,9 +30,8 @@ function AddTask(){
                     backgroundColor:"#ffffff",
                     paddingLeft:"10px",
                      fontSize:"1.1rem"
-                 }}
-                 onKeyDown={(e)=> e.key === "Enter"&& dispatch(addTask(taskText))}
-                 onChange={userInput} value={taskText} type="text" placeholder="Add task"/>
+                    }}             
+                    onChange={userInput} value={taskText} type="text" placeholder="Add task"/>
                  <button style={{
                    backgroundColor:"#8B6F47" ,
                    color:"whitesmoke",
